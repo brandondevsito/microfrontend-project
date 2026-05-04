@@ -1,6 +1,6 @@
 # Micro Frontend con Vite y React
 
-Proyecto de ejemplo de arquitectura **Micro Frontend** utilizando Vite, React y el plugin de federación de módulos.
+Proyecto de ejemplo de arquitectura **Micro Front-end** utilizando Vite , React y el plugin de federación de módulos.
 
 ## 📋 Estructura del Proyecto
 
